@@ -1,18 +1,11 @@
 <resources>
-    <!-- Nombre de la app -->
-    <string name="app_name">Promedio Alumnos</string>
-
-    <!-- Labels -->
-    <string name="ingresar_teoria">Ingrese notas de teoría</string>
-    <string name="ingresar_laboratorio">Ingrese notas de laboratorio</string>
-    <string name="btn_calcular">Calcular Promedio</string>
-    <string name="btn_limpiar">Limpiar</string>
-
-    <!-- Resultados -->
-    <string name="resultado_final">Resultado Final</string>
-    <string name="mensaje_aprobado">APROBADO </string>
-    <string name="mensaje_desaprobado">DESAPROBADO </string>
-
-    <!-- Ranking -->
-    <string name="titulo_ranking">Ranking de Alumnos</string>
+    <string name="app_name">Calculadora de Propinas</string>
+    <string name="find_beer">Buscar cerveza</string>
+    <string name="brands">Marcas recomendadas</string>
+    <string-array name="porcentajes_propina">
+        <item>5</item>
+        <item>10</item>
+        <item>15</item>
+        <item>20</item>
+    </string-array>
 </resources>
